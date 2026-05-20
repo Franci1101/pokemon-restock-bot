@@ -13,7 +13,6 @@ from database import (
 )
 
 from notifier import send_alert
-from scanners.gamestop import scan_product as scan_gamestop
 from scanners.fantasiastore import scan_category as scan_fantasiastore_category
 
 
@@ -107,9 +106,6 @@ def passes_keyword_filters(product, item):
     return True
 
 def scan_item(item):
-    if item["store"] == "gamestop":
-        return [scan_gamestop(item)]
-
     if item["store"] == "fantasiastore":
         return scan_fantasiastore_category(item)
 
