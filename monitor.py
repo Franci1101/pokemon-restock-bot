@@ -43,11 +43,18 @@ def should_send_alert(product, old_state):
 
     if price is None:
         return False
+    
+    avg_price = get_average_price(product["id"])
 
-    min_price = product.get("min_price")
+    min_average_price = product.get("min_average_price")
 
-    if min_price is not None:
-        if price < min_price:
+    if min_average_price is not None:
+
+        # Se non abbiamo ancora storico,
+        # usiamo temporaneamente il prezzo attuale
+        reference_price = avg_price if avg_price is not None else price
+
+        if reference_price < min_average_price:
             return False
 
     if is_price_anomaly(product):

@@ -1,8 +1,11 @@
 from telegram import Bot, InlineKeyboardButton, InlineKeyboardMarkup
 import os
 
-TOKEN = os.getenv("TELEGRAM_TOKEN")
-CHANNEL_ID = os.getenv("CHANNEL_ID")
+'''TOKEN = os.getenv("TELEGRAM_TOKEN")
+CHANNEL_ID = os.getenv("CHANNEL_ID")'''
+
+TOKEN = "8561761507:AAHYGsyqwCjcNQ_zhBRstWJgT0FFukViLhQ"
+CHANNEL_ID = "@pokemonrestockita"
 
 bot = Bot(token=TOKEN)
 

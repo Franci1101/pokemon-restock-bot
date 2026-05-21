@@ -6,7 +6,7 @@
     "mode": "category_scan",
     "url": "https://fantasiastore.it/it/13-carte-pokemon",
     "pages": 5,
-    "min_price": 8,
+    "min_average_price": 20,
     "keep_keywords": [
       "charizard",
       "151",
